@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30804.86
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBSender", "SBSender\SBSender.csproj", "{4BCC1F09-655D-40F9-A146-31E4F02969B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBShared", "SBShared\SBShared.csproj", "{0A0BC0D6-ED3A-43D4-A7EA-C7E8E9F5E66A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBReceiver", "SBReceiver\SBReceiver.csproj", "{F82507BB-5304-4ADE-ACAA-841C817A85F3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4BCC1F09-655D-40F9-A146-31E4F02969B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BCC1F09-655D-40F9-A146-31E4F02969B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BCC1F09-655D-40F9-A146-31E4F02969B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BCC1F09-655D-40F9-A146-31E4F02969B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A0BC0D6-ED3A-43D4-A7EA-C7E8E9F5E66A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A0BC0D6-ED3A-43D4-A7EA-C7E8E9F5E66A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A0BC0D6-ED3A-43D4-A7EA-C7E8E9F5E66A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A0BC0D6-ED3A-43D4-A7EA-C7E8E9F5E66A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F82507BB-5304-4ADE-ACAA-841C817A85F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F82507BB-5304-4ADE-ACAA-841C817A85F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F82507BB-5304-4ADE-ACAA-841C817A85F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F82507BB-5304-4ADE-ACAA-841C817A85F3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7FA0E073-7F32-4F77-ADF9-A245AE6D159A}
+	EndGlobalSection
+EndGlobal
